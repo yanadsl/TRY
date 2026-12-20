@@ -1,0 +1,3 @@
+# Home Assistant Google Assistant Local SDK 2.1.6 (UDP experiment)
+
+Experimental UDP discovery extension of the official [2.1.6 release](https://github.com/NabuCasa/home-assistant-google-assistant-local-sdk/releases/tag/2.1.6), with mDNS and existing intent handlers preserved. Original source: [2.1.6 tag](https://github.com/NabuCasa/home-assistant-google-assistant-local-sdk/tree/2.1.6) and [source archive](https://github.com/NabuCasa/home-assistant-google-assistant-local-sdk/archive/refs/tags/2.1.6.tar.gz). The UDP approach is based on the report in [issue #40](https://github.com/NabuCasa/home-assistant-google-assistant-local-sdk/issues/40). The modified JS and patch are included. GPL-3.0, see LICENSE.
